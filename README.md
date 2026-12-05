@@ -1,50 +1,19 @@
-# My Portfolio
+# ashutosh.social
 
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/threejs-black.svg?style=for-the-badge&logo=three.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-green.svg?style=for-the-badge&logo=greensock&logoColor=white)
+Personal site of Ashutosh Kumar Tripathi. Plain HTML, CSS and JavaScript with no build step.
 
-My  modern portfolio showcasing AI/ML projects with immersive 3D visuals and smooth animations.
+- `index.html`, `voyage.css`, `voyage.js`, `voyage-audio.js`: the home page, a paper-boat voyage drawn with Three.js (loaded from a CDN).
+- `plain.html`, `styles.css`, `script.js`: the plain version of the same content.
+- `Ashutosh_Resume.pdf`: the résumé both pages link to.
 
-## Features
-- Three.js powered 3D visualizations
-- GSAP animations with scroll triggers
-- Responsive mobile-first design
-- Vite-powered development environment
-- Interactive project showcases
+## Preview
 
-## Installation
-```bash
-npm install
-npm run dev
-```
+Serve the folder with any static server, for example:
 
-## Usage
-1. Develop with hot reloading:
-```bash
-npm run dev
-```
-2. Production build:
-```bash
-npm run build
-```
-3. Preview production build:
-```bash
-npm run preview
-```
+    python -m http.server 4173
 
-## Deployment
-1. Configure GitHub Pages in repository settings
-2. Set build command in deployment workflow:
-```yml
-- name: Build Project
-  run: npm run build
-```
-3. Deploy to `gh-pages` branch
+then open http://localhost:4173/. Opening the files directly does not run the scripts.
 
-## Screenshots
-<!-- Add screenshots after deployment -->
-![Project Showcase](./screenshots/showcase.png)
+## Deploy
 
-## License
-MIT License - see [LICENSE](LICENSE) for details
+Vercel serves this repository as it is (`vercel.json` turns the build off). Pushing to `main` publishes to https://www.ashutosh.social/.

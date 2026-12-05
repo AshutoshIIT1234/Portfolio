@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ashutosh Kumar Tripathi — AI + Full-Stack Engineer (plain site)</title>
+  <meta name="description" content="Ashutosh Kumar Tripathi is an AI + full-stack engineer at IIT Patna and co-founder of Vasudev AI. He ships products end to end: Learnivo AI, Tracketask, Medication Proctor and more.">
+  <meta name="author" content="Ashutosh Kumar Tripathi">
+  <meta name="theme-color" content="#F3F0E8">
+  <link rel="canonical" href="https://www.ashutosh.social/plain.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.ashutosh.social/plain.html">
+  <meta property="og:title" content="Ashutosh Kumar Tripathi — AI + Full-Stack Engineer">
+  <meta property="og:description" content="I ship products, not just code. AI systems and full-stack products, built end to end.">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23E2401B'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23FFF8F2'%3EAT%3C/text%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Theme + intro state before first paint, with a failsafe if the main script never runs. -->
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var theme = null, seen = false;
+      try { theme = localStorage.getItem('theme'); seen = sessionStorage.getItem('intro') === '1'; } catch (e) {}
+      if (theme !== 'light' && theme !== 'dark') {
+        theme = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+      root.setAttribute('data-theme', theme);
+      root.classList.add('js');
+      var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!seen && !calm) root.classList.add('is-loading');
+      setTimeout(function () {
+        if (window.__siteReady) return;
+        root.classList.remove('is-loading');
+        root.classList.add('is-ready', 'no-reveal');
+      }, 5000);
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ashutosh Kumar Tripathi",
+    "url": "https://www.ashutosh.social/",
+    "jobTitle": "AI + Full-Stack Engineer",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Indian Institute of Technology Patna" },
+    "worksFor": { "@type": "Organization", "name": "Mondee" },
+    "sameAs": [
+      "https://github.com/AshutoshIIT1234",
+      "https://www.linkedin.com/in/ashutosh-tripathi-dev/",
+      "https://medium.com/@tripathiashu342"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow-ur" viewBox="0 0 24 24"><path d="M7 17 17 7M9 7h8v8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.83-1.9 3.76-1.9 4.02 0 4.88 2.5 4.88 5.9V21h-4v-5c0-1.3-.03-2.9-1.8-2.9s-2.1 1.36-2.1 2.8V21h-4V9.75Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <!-- Intro -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro-top"><span>Ashutosh Kumar Tripathi</span><span>Portfolio / 2026</span></div>
+    <div class="intro-num" id="introNum">000</div>
+    <div class="intro-bottom"><span>AI + full-stack engineer</span><span>Loading the good stuff</span></div>
+  </div>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor" id="cursor" aria-hidden="true"><span id="cursorLabel"></span></div>
+
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Ashutosh Kumar Tripathi, back to top">
+        <span class="brand-mark" aria-hidden="true">AT</span>
+        <span class="brand-name">Ashutosh Tripathi</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Primary">
+        <a href="#work">Work</a>
+        <a href="#experience">Experience</a>
+        <a href="#about">About</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="kbd-btn" id="paletteOpen" type="button" aria-label="Open command menu">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <span class="kbd" id="kbdHint">Ctrl K</span>
+        </button>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">
+          <svg class="icon i-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+          <svg class="icon i-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        </button>
+        <a class="btn btn-small" href="Ashutosh_Resume.pdf" target="_blank" rel="noopener">Résumé</a>
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ───────────── Hero ───────────── -->
+    <section class="hero" id="hero">
+      <canvas class="hero-canvas" id="heroCanvas" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>
+          <span class="pulse" aria-hidden="true"></span>
+          AI + full-stack engineer <span class="sep">/</span> IIT Patna <span class="sep">/</span> India
+        </p>
+
+        <div class="hero-head">
+          <h1 class="hero-title" id="heroTitle">
+            <span class="sr-only">I ship products, not just code.</span>
+            <span class="line line-1" data-split aria-hidden="true">I ship products,</span>
+            <span class="line line-2" aria-hidden="true"><em data-split>not just code.</em></span>
+          </h1>
+
+          <a class="stamp" id="stamp" href="#contact" data-cursor="Say hi" aria-label="Open to collaboration. Get in touch.">
+            <svg viewBox="0 0 200 200" aria-hidden="true">
+              <defs><path id="stampCircle" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+              <g class="stamp-spin" id="stampSpin">
+                <text><textPath href="#stampCircle" textLength="484" lengthAdjust="spacing">OPEN TO COLLABORATION · LET'S BUILD SOMETHING · </textPath></text>
+              </g>
+              <circle class="stamp-core" cx="100" cy="100" r="46"/>
+              <path class="stamp-arrow" d="M86 114 114 86M94 86h20v20"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-body">
+          <div class="hero-copy" data-reveal style="--d:.5s">
+            <p class="lede">
+              I'm Ashutosh, a builder first. I take ideas from zero to one: AI systems, full-stack products,
+              and the unglamorous plumbing that keeps them standing in production.
+            </p>
+            <div class="hero-cta">
+              <a class="btn btn-primary magnetic" href="#work">See the work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+              <a class="btn magnetic" href="#contact">Get in touch</a>
+              <span class="socials">
+                <a class="icon-btn magnetic" href="https://github.com/AshutoshIIT1234" target="_blank" rel="noopener" aria-label="GitHub"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg></a>
+                <a class="icon-btn magnetic" href="https://www.linkedin.com/in/ashutosh-tripathi-dev/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+                <a class="icon-btn magnetic" href="mailto:ashutosh_2312res192@iitp.ac.in" aria-label="Email"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a>
+              </span>
+            </div>
+          </div>
+
+          <dl class="now-card" data-reveal style="--d:.6s">
+            <div class="now-row"><dt>Now</dt><dd><strong>Agentic AI Intern at Mondee</strong>, Hyderabad</dd></div>
+            <div class="now-row"><dt>Co-founded</dt><dd>Vasudev AI, a developer collective for early-stage startups</dd></div>
+            <div class="now-row"><dt>Studying</dt><dd>B.Sc. Computer Science &amp; Data Analytics, IIT Patna</dd></div>
+            <div class="now-row"><dt>Learning</dt><dd>LLM fine-tuning &amp; RAG, distributed systems, Go</dd></div>
+            <div class="now-row"><dt>Local time</dt><dd><span id="clock">--:--</span> IST</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Numbers ───────────── -->
+    <section class="stats" aria-label="At a glance">
+      <div class="wrap stats-grid">
+        <div class="stat" data-reveal>
+          <span class="stat-num"><span data-count="654" data-live="contrib">654</span></span>
+          <span class="stat-label">GitHub contributions in the last year</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.06s">
+          <span class="stat-num"><span data-count="96" data-live="repos">96</span></span>
+          <span class="stat-label">Public repositories</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.12s">
+          <span class="stat-num"><span data-count="21">21</span></span>
+          <span class="stat-label">Pull requests merged outside my own repos</span>
+        </div>
+        <div class="stat" data-reveal style="--d:.18s">
+          <span class="stat-num"><span data-count="1.1" data-decimals="1">1.1</span>K</span>
+          <span class="stat-label">Followers on LinkedIn</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Marquee ───────────── -->
+    <div class="bands" aria-hidden="true">
+      <div class="marquee">
+        <div class="marquee-track" data-marquee="1">
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>PyTorch</span><span>LLMs</span><span>PostgreSQL</span><span>Prisma</span><span>Socket.IO</span><span>LiveKit</span><span>Docker</span><span>Hugging Face</span><span>Python</span>
+          <span>React</span><span>Next.js</span><span>Node.js</span><span>PyTorch</span><span>LLMs</span><span>PostgreSQL</span><span>Prisma</span><span>Socket.IO</span><span>LiveKit</span><span>Docker</span><span>Hugging Face</span><span>Python</span>
+        </div>
+      </div>
+      <div class="marquee marquee-accent">
+        <div class="marquee-track" data-marquee="-1">
+          <span>AI engineer</span><span>Full-stack developer</span><span>Co-founder</span><span>Open-source contributor</span><span>Hackathon finalist</span><span>Builder</span>
+          <span>AI engineer</span><span>Full-stack developer</span><span>Co-founder</span><span>Open-source contributor</span><span>Hackathon finalist</span><span>Builder</span>
+          <span>AI engineer</span><span>Full-stack developer</span><span>Co-founder</span><span>Open-source contributor</span><span>Hackathon finalist</span><span>Builder</span>
+          <span>AI engineer</span><span>Full-stack developer</span><span>Co-founder</span><span>Open-source contributor</span><span>Hackathon finalist</span><span>Builder</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ───────────── Work ───────────── -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-label">01 / Work</p>
+          <h2>Things I've <em>shipped</em></h2>
+          <p class="section-intro">Products with real users first, then the experiments and hackathon builds that got me here.</p>
+        </header>
+
+        <div class="scards" id="scards">
+
+          <!-- Learnivo -->
+          <article class="scard" style="--i:0">
+            <div class="scard-inner">
+              <div class="scard-copy">
+                <p class="scard-num">01 <span>/ 03</span></p>
+                <p class="tag-line"><span class="tag tag-accent">Flagship</span><span class="tag">EdTech for Bharat</span></p>
+                <h3>Learnivo AI</h3>
+                <p>
+                  An AI platform for Indian educators that takes the repetitive work off a teacher's desk:
+                  lesson planning, assessment creation and paper digitization. Built with the Vasudev AI team and
+                  pitched at the Campus Tank Startup Expo, AI Fest 2026.
+                </p>
+                <dl class="mini-stats">
+                  <div><dt>50+</dt><dd>educators reached</dd></div>
+                  <div><dt>10+ hrs</dt><dd>saved per teacher, weekly</dd></div>
+                </dl>
+                <ul class="chips"><li>React</li><li>Next.js</li><li>Python</li><li>LangChain</li><li>Gemini</li><li>Firebase</li></ul>
+                <a class="text-link" href="https://vasudev-sahayak-dev.vercel.app/" target="_blank" rel="noopener" data-cursor="Open">Visit the live product <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+              </div>
+
+              <div class="viz viz-accent" data-steps="4" aria-hidden="true">
+                <div class="viz-tilt">
+                  <div class="win">
+                    <div class="win-bar"><i></i><i></i><i></i><span>new lesson</span></div>
+                    <div class="win-body">
+                      <p class="prompt" data-at="1"><span>Class 8 · Science · Photosynthesis</span></p>
+                      <ul class="gen">
+                        <li data-at="2"><span class="tick"></span><b>Lesson plan</b><i><s>queued</s><u>drafted</u></i></li>
+                        <li data-at="3"><span class="tick"></span><b>Assessment</b><i><s>queued</s><u>generated</u></i></li>
+                        <li data-at="4"><span class="tick"></span><b>Papers</b><i><s>queued</s><u>digitized</u></i></li>
+                      </ul>
+                    </div>
+                  </div>
+                </div>
+                <span class="viz-caption">Illustration · three chores, automated</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Tracketask -->
+          <article class="scard" style="--i:1">
+            <div class="scard-inner">
+              <div class="scard-copy">
+                <p class="scard-num">02 <span>/ 03</span></p>
+                <p class="tag-line"><span class="tag">SaaS</span><span class="tag">Project management</span></p>
+                <h3>Tracketask</h3>
+                <p>
+                  Team productivity management for early-stage, fast-moving startups, with intelligent task
+                  prioritization, automated status updates and predictive risk reporting.
+                </p>
+                <ul class="chips"><li>React</li><li>Node.js</li><li>TypeScript</li><li>ML</li></ul>
+                <a class="text-link" href="https://tracketask.com/" target="_blank" rel="noopener" data-cursor="Open">tracketask.com <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+              </div>
+
+              <div class="viz viz-ink" data-steps="3" aria-hidden="true">
+                <div class="viz-tilt">
+                  <div class="board">
+                    <p class="board-head"><span>Sprint board</span><span class="board-sync" data-at="1">auto-prioritized</span></p>
+                    <ul class="tasks" data-at="1">
+                      <li class="task task-a"><em>P1</em><b>Onboarding flow</b><span class="bar" style="--w:72%"></span></li>
+                      <li class="task task-b"><em>P2</em><b>Billing webhook</b><span class="bar" style="--w:45%"></span></li>
+                      <li class="task task-c"><em>P0</em><b>Auth hardening</b><span class="bar" style="--w:28%"></span><strong data-at="2">at risk</strong></li>
+                      <li class="task task-d"><em>P3</em><b>Docs refresh</b><span class="bar" style="--w:88%"></span></li>
+                    </ul>
+                    <p class="board-toast" data-at="3"><span class="tick"></span>Status update sent to the team</p>
+                  </div>
+                </div>
+                <span class="viz-caption">Illustration · priorities that sort themselves</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Medication Proctor -->
+          <article class="scard" style="--i:2">
+            <div class="scard-inner">
+              <div class="scard-copy">
+                <p class="scard-num">03 <span>/ 03</span></p>
+                <p class="tag-line"><span class="tag">Hackathon build</span><span class="tag">Computer vision</span></p>
+                <h3>Medication Proctor</h3>
+                <p>
+                  A real-time AI proctor that supervises medication administration over live video. It walks
+                  clinicians through a safety protocol, speaks naturally and annotates the feed. Built for the
+                  WeMakeDevs Vision Agents Hackathon.
+                </p>
+                <ul class="chips"><li>Gemini Realtime</li><li>Roboflow</li><li>Stream Video</li><li>Next.js</li></ul>
+                <p class="card-links">
+                  <a class="text-link" href="https://medium.com/@tripathiashu342/the-ai-proctor-how-i-built-a-real-time-surgical-guardian-for-the-vision-agents-hackathon-b7f8bee330a4" target="_blank" rel="noopener" data-cursor="Read">Read the write-up <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+                  <a class="text-link" href="https://github.com/AshutoshIIT1234/medication-proctor" target="_blank" rel="noopener" data-cursor="Code">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+                </p>
+              </div>
+
+              <div class="viz viz-soft" data-steps="5" aria-hidden="true">
+                <div class="viz-tilt">
+                  <div class="proctor">
+                    <div class="cam">
+                      <span class="cam-rec">Live</span>
+                      <span class="cam-box"><i>PPE ok</i></span>
+                      <span class="cam-line"></span>
+                    </div>
+                    <ol class="protocol">
+                      <li data-at="1"><span class="tick"></span>PPE check</li>
+                      <li data-at="2"><span class="tick"></span>Hand hygiene</li>
+                      <li data-at="3"><span class="tick"></span>Medication ID</li>
+                      <li data-at="4"><span class="tick"></span>Administration</li>
+                      <li data-at="5"><span class="tick"></span>Documentation</li>
+                    </ol>
+                  </div>
+                </div>
+                <span class="viz-caption">Illustration · a protocol, watched live</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Index -->
+        <h3 class="index-title" data-reveal>More from the log</h3>
+        <ol class="index" data-reveal>
+          <li class="index-row">
+            <span class="index-num">04</span>
+            <div class="index-main">
+              <h4>bharat-pincode</h4>
+              <p>An offline-first Indian pincode library: instant lookups, nearby search by distance and fuzzy matching, with zero dependencies.</p>
+            </div>
+            <span class="index-stack">TypeScript · Zero deps</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/india-pincode" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">05</span>
+            <div class="index-main">
+              <h4>Humrahi</h4>
+              <p>An AI travel companion for India's last-mile transport, pairing route planning with community-sourced local knowledge.</p>
+            </div>
+            <span class="index-stack">Dart · AI routing</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/Humarahi" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">06</span>
+            <div class="index-main">
+              <h4>MGNREGA District Dashboard</h4>
+              <p>A visual, low-literacy-friendly dashboard that helps rural citizens read their district's MGNREGA performance, in Hindi and English, with offline support.</p>
+            </div>
+            <span class="index-stack">JavaScript · Offline-capable</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/Manrega-Project" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">07</span>
+            <div class="index-main">
+              <h4>UniPulse AI</h4>
+              <p>University news and feedback intelligence: a full-stack sentiment analysis system fed by Reddit scraping.</p>
+            </div>
+            <span class="index-stack">JavaScript · Sentiment analysis</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/Unipulse" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">08</span>
+            <div class="index-main">
+              <h4>ltx-cli</h4>
+              <p>A reproducible CLI for LTX-2 video generation with presets, configs and smart defaults.</p>
+            </div>
+            <span class="index-stack">Python · CLI</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/ltx-cli" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">09</span>
+            <div class="index-main">
+              <h4>JARVIS</h4>
+              <p>A voice-activated personal assistant that connects multiple productivity platforms through natural language.</p>
+            </div>
+            <span class="index-stack">Python · NLP · Speech API</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/jarvis" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">10</span>
+            <div class="index-main">
+              <h4>YouTube Sentiment Analyzer</h4>
+              <p>Fetches the comments on any YouTube video and classifies them as positive or negative.</p>
+            </div>
+            <span class="index-stack">Streamlit · Scikit-learn · NLP</span>
+            <span class="index-links">
+              <a href="https://huggingface.co/spaces/AshuMlcoder/Youtube_Sentiment-Analyzer" target="_blank" rel="noopener">Demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+              <a href="https://github.com/AshutoshIIT1234/youtube-comment-sentiment-analyzer" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+            </span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">11</span>
+            <div class="index-main">
+              <h4>Anime Recommendation System</h4>
+              <p>A content-based recommender using TF-IDF and cosine similarity across 16,000+ titles.</p>
+            </div>
+            <span class="index-stack">Python · TF-IDF · Streamlit</span>
+            <span class="index-links">
+              <a href="https://huggingface.co/spaces/AshuMlcoder/Anime-Recommendation-System" target="_blank" rel="noopener">Demo <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+              <a href="https://github.com/AshutoshIIT1234/anime-recommendation-system" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+            </span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">12</span>
+            <div class="index-main">
+              <h4>DroidRun Automation</h4>
+              <p>An automated LinkedIn outreach workflow powered by DroidRun, built during the DroidRun hackathon at IIT Patna.</p>
+            </div>
+            <span class="index-stack">Python · DroidRun</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/droidrun-project" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+          <li class="index-row">
+            <span class="index-num">13</span>
+            <div class="index-main">
+              <h4>Press and Connect</h4>
+              <p>A browser puzzle game built around connection-based mechanics.</p>
+            </div>
+            <span class="index-stack">JavaScript · HTML5 · CSS3</span>
+            <span class="index-links"><a href="https://github.com/AshutoshIIT1234/new-project" target="_blank" rel="noopener">Code <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></span>
+          </li>
+        </ol>
+
+        <!-- Open source -->
+        <div class="oss" data-reveal>
+          <h3 class="index-title">Open source</h3>
+          <div class="oss-grid">
+            <p class="oss-note">
+              I contribute upstream when a tool I use breaks. Three merged pull requests so far to
+              <a class="text-link" href="https://github.com/OrchestratorInc/agent-orchestrator" target="_blank" rel="noopener">agent-orchestrator</a>,
+              an agent IDE for running fleets of coding agents, plus 18 more merged on team and client codebases.
+            </p>
+            <ul class="ledger">
+              <li>
+                <div><b><a href="https://github.com/OrchestratorInc/agent-orchestrator/pull/3511" target="_blank" rel="noopener">Session pinning in the sidebar</a></b><span>agent-orchestrator · PR #3511 · feature</span></div>
+                <em>Merged Aug 2026</em>
+              </li>
+              <li>
+                <div><b><a href="https://github.com/OrchestratorInc/agent-orchestrator/pull/3082" target="_blank" rel="noopener">Correct process-liveness checks on Windows ConPTY</a></b><span>agent-orchestrator · PR #3082 · fix</span></div>
+                <em>Merged Jul 2026</em>
+              </li>
+              <li>
+                <div><b><a href="https://github.com/OrchestratorInc/agent-orchestrator/pull/3090" target="_blank" rel="noopener">Remove a partial Prettier setup</a></b><span>agent-orchestrator · PR #3090 · chore</span></div>
+                <em>Merged Jul 2026</em>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Live GitHub heatmap -->
+        <div class="gh" id="gh" data-reveal>
+          <div class="gh-head">
+            <h3 class="index-title">A year of commits <span class="live" id="ghLive"><i></i>snapshot</span></h3>
+            <p class="gh-sum"><b id="ghTotal">654</b> contributions across <b id="ghDays">201</b> active days</p>
+          </div>
+          <div class="gh-scroll" id="ghScroll">
+            <div class="gh-grid" id="ghGrid" role="img" aria-label="GitHub contribution heatmap for the last year"></div>
+          </div>
+          <div class="gh-foot">
+            <a class="text-link" href="https://github.com/AshutoshIIT1234" target="_blank" rel="noopener">@AshutoshIIT1234 on GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+            <p class="gh-legend">Less <i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i> More</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Experience ───────────── -->
+    <section class="section sheet invert" id="experience">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-label">02 / Experience</p>
+          <h2>Where I've <em>worked</em></h2>
+        </header>
+
+        <div class="timeline">
+          <article class="role" data-reveal>
+            <p class="role-when">Jul 2026 — Present<span>Hyderabad</span></p>
+            <div class="role-what">
+              <h3>Mondee</h3>
+              <p class="role-title">Agentic AI Intern <span class="badge">Current</span></p>
+            </div>
+            <div class="role-detail">
+              <ul>
+                <li>Building agentic AI solutions (LLM agents, MCP) for Tabhi's B2B travel platform, including AI agents for travel pricing and analytics that cut manual processing effort by 35%.</li>
+                <li>Built Java / Spring Boot REST APIs and data models, and integrated third-party messaging and voice APIs into an AI-powered, multichannel customer-support system.</li>
+              </ul>
+              <ul class="chips"><li>LLM agents</li><li>MCP</li><li>Java</li><li>Spring Boot</li><li>REST APIs</li></ul>
+            </div>
+          </article>
+
+          <article class="role" data-reveal>
+            <p class="role-when">Jul 2025 — Jul 2026<span>Remote</span></p>
+            <div class="role-what">
+              <h3>Vasudev AI</h3>
+              <p class="role-title">Co-founder · Full Stack Developer</p>
+            </div>
+            <div class="role-detail">
+              <ul>
+                <li>Co-founded a developer collective delivering production-grade tech for early-stage startups.</li>
+                <li>Built a full-stack bakery management system for Star Anish Bakery covering inventory, orders and operations.</li>
+                <li>Developed the marketing and product website for Utsavvy, a government-granted event-tech startup: UI, performance and deployment.</li>
+                <li>Owned complete project lifecycles, from requirement gathering and system design to deployment.</li>
+              </ul>
+              <ul class="chips"><li>React</li><li>Node.js</li><li>UI/UX</li><li>Deployment</li></ul>
+            </div>
+          </article>
+
+          <article class="role" data-reveal>
+            <p class="role-when">Apr 2025 — Apr 2026<span>Startup</span></p>
+            <div class="role-what">
+              <h3>Nextute</h3>
+              <p class="role-title">Software Developer Intern</p>
+            </div>
+            <div class="role-detail">
+              <ul>
+                <li>Shipped production web modules end to end with Next.js, React and Express.js in a fast-paced startup.</li>
+                <li>Designed and optimized NeonDB schemas for scalable, real-time data workflows.</li>
+                <li>Led REST API design discussions with the backend team, focused on performance, maintainability and clean separation of concerns.</li>
+                <li>Introduced a component-driven design system that cut redundancy and sped up cross-team development.</li>
+              </ul>
+              <ul class="chips"><li>Next.js</li><li>React</li><li>Express.js</li><li>NeonDB</li><li>REST APIs</li></ul>
+            </div>
+          </article>
+
+          <article class="role" data-reveal>
+            <p class="role-when">Aug 2023 — Present<span>Education</span></p>
+            <div class="role-what">
+              <h3>IIT Patna</h3>
+              <p class="role-title">B.Sc. Computer Science &amp; Data Analytics</p>
+            </div>
+            <div class="role-detail">
+              <ul>
+                <li>CPI 8.1, with a focus on machine learning, deep learning and data analytics.</li>
+                <li>Active in hackathons and coding competitions while building real products alongside coursework.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── About + stack ───────────── -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-label">03 / About</p>
+          <h2>How I <em>work</em></h2>
+        </header>
+
+        <p class="manifesto" id="manifesto">I work where AI research meets shipped product. Give me a model, an API and a rough idea, and I'll turn it into something people can actually use. I start from the problem, design for the person on the other side of the screen, and care about the gap between a demo that works once and a system that scales. I build more than I sleep.</p>
+
+        <div class="principles">
+          <article class="principle" data-reveal>
+            <span class="principle-num">i.</span>
+            <h3>Problem first</h3>
+            <p>I start from first principles and break a messy problem into pieces small enough to solve cleanly.</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.06s">
+            <span class="principle-num">ii.</span>
+            <h3>Product, not just code</h3>
+            <p>Every feature is designed around the person on the other side of the screen.</p>
+          </article>
+          <article class="principle" data-reveal style="--d:.12s">
+            <span class="principle-num">iii.</span>
+            <h3>AI that survives production</h3>
+            <p>I care about the gap between a demo that works once and a system that scales.</p>
+          </article>
+        </div>
+
+        <div class="pile-wrap" id="skills" data-reveal>
+          <div class="pile-head">
+            <h3 class="list-title">The stack <span class="pile-hint">· grab one and throw it</span></h3>
+            <p class="pile-legend"><span data-k="ai">AI &amp; ML</span><span data-k="web">Web &amp; real-time</span><span data-k="data">Data &amp; tooling</span></p>
+            <button class="pile-reset" id="pileReset" type="button" hidden>Drop again</button>
+          </div>
+          <ul class="pile" id="pile">
+            <li data-k="ai">PyTorch</li><li data-k="web">React</li><li data-k="data">Python</li><li data-k="ai">LLMs &amp; GPT</li><li data-k="web">Next.js</li>
+            <li data-k="data">TypeScript</li><li data-k="ai">Hugging Face</li><li data-k="web">Node.js</li><li data-k="data">PostgreSQL</li><li data-k="ai">Scikit-learn</li>
+            <li data-k="web">React Native</li><li data-k="data">Docker</li><li data-k="ai">Keras</li><li data-k="web">Express.js</li><li data-k="data">JavaScript</li>
+            <li data-k="ai">CNN / RNN</li><li data-k="web">Socket.IO</li><li data-k="data">NeonDB</li><li data-k="ai">ADK Agents</li><li data-k="web">LiveKit</li>
+            <li data-k="data">Prisma</li><li data-k="web">Three.js</li><li data-k="data">C++</li><li data-k="data">Firebase</li><li data-k="data">Git</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Recognition ───────────── -->
+    <section class="section" id="recognition">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-label">04 / Recognition</p>
+          <h2>Hackathons &amp; <em>credentials</em></h2>
+        </header>
+
+        <div class="recog-grid">
+          <div data-reveal>
+            <h3 class="list-title">On stage</h3>
+            <ul class="ledger">
+              <li><div><b>TBA Startup Hackathon</b><span>IIM Ahmedabad</span></div><em>Finalist</em></li>
+              <li><div><b>Campus Tank Startup Expo</b><span>AI Fest 2026, Chandigarh University</span></div><em>Pitched Learnivo AI</em></li>
+              <li><div><b>Vision Agents Hackathon</b><span>WeMakeDevs</span></div><em>Built Medication Proctor</em></li>
+              <li><div><b>DroidRun Automation Hackathon</b><span>IIT Patna</span></div><em>Participant</em></li>
+              <li><div><b>Trae IDE Hackathon</b><span>Trae</span></div><em>Participant</em></li>
+              <li><div><b>DevFest Ranchi 2026</b><span>Google Developer Group, Ranchi</span></div><em>Community partner, via Vasudev AI</em></li>
+            </ul>
+          </div>
+
+          <div data-reveal style="--d:.08s">
+            <h3 class="list-title">Certifications</h3>
+            <ul class="ledger">
+              <li><div><b>Develop GenAI Apps with Gemini and Streamlit</b><span>Google · Skill badge</span></div><em>May 2025</em></li>
+              <li><div><b>Gemini for Data Scientists and Analysts</b><span>Google</span></div><em>May 2025</em></li>
+              <li><div><b>AI Agents Course</b><span>Hugging Face</span></div><em>Apr 2025</em></li>
+              <li><div><b>Fundamentals of AI Agents</b><span>Hugging Face</span></div><em>Apr 2025</em></li>
+              <li><div><b>Generative AI: The Evolution of Thoughtful Online Search</b><span>LinkedIn Learning</span></div><em>Aug 2023</em></li>
+              <li><div><b>What Is Generative AI?</b><span>LinkedIn Learning</span></div><em>Aug 2023</em></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Writing ───────────── -->
+    <section class="section" id="writing">
+      <div class="wrap">
+        <header class="section-head" data-reveal>
+          <p class="section-label">05 / Writing</p>
+          <h2>Notes from the <em>build</em></h2>
+        </header>
+
+        <div class="writing-grid">
+          <a class="post" href="https://medium.com/@tripathiashu342/the-ai-proctor-how-i-built-a-real-time-surgical-guardian-for-the-vision-agents-hackathon-b7f8bee330a4" target="_blank" rel="noopener" data-reveal data-cursor="Read">
+            <p class="post-meta">Medium · Mar 1, 2026 · 3 min read</p>
+            <h3>The AI Proctor: how I built a real-time surgical guardian for the Vision Agents Hackathon</h3>
+            <p>
+              Notes on building an agent that watches a clinical setting and acts on it: fighting hallucination,
+              cutting latency, and getting PPE detection to run in real time.
+            </p>
+            <span class="text-link">Read on Medium <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></span>
+          </a>
+
+          <figure class="quote" data-reveal style="--d:.08s">
+            <blockquote>Still hesitant by nature. Still reaching out anyway.</blockquote>
+            <figcaption>
+              From a note on cold outreach and learning to hear "no".
+              <a class="text-link" href="https://www.linkedin.com/posts/ashutosh-tripathi-dev_outreach-experience-journey-activity-7491448828429180928-sJta" target="_blank" rel="noopener">Read it on LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ───────────── Contact ───────────── -->
+    <section class="section sheet on-accent contact" id="contact">
+      <div class="wrap">
+        <p class="section-label" data-reveal>06 / Contact</p>
+        <div class="contact-top">
+          <h2 class="contact-title" data-reveal>Let's build <em>something.</em></h2>
+          <a class="big-cta magnetic" href="mailto:ashutosh_2312res192@iitp.ac.in" data-cursor="Email">
+            <span>Say hello</span>
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg>
+          </a>
+        </div>
+
+        <div class="contact-grid">
+          <div data-reveal>
+            <p class="contact-lede">
+              Recruiter, founder or fellow builder, I'd like to hear what you're working on. Email is the fastest way to reach me.
+            </p>
+            <div class="mail-row">
+              <a class="mail-link" href="mailto:ashutosh_2312res192@iitp.ac.in" data-cursor="Email">ashutosh_2312res192<wbr>@iitp.ac.in</a>
+              <button class="icon-btn" id="copyEmail" type="button" aria-label="Copy email address" data-cursor="Copy"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></button>
+            </div>
+            <ul class="contact-links">
+              <li><a class="magnetic" href="https://github.com/AshutoshIIT1234" target="_blank" rel="noopener">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
+              <li><a class="magnetic" href="https://www.linkedin.com/in/ashutosh-tripathi-dev/" target="_blank" rel="noopener">LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
+              <li><a class="magnetic" href="https://medium.com/@tripathiashu342" target="_blank" rel="noopener">Medium <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
+              <li><a class="magnetic" href="tel:+918787262605">+91 87872 62605</a></li>
+              <li><a class="magnetic" href="Ashutosh_Resume.pdf" target="_blank" rel="noopener">Résumé (PDF) <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a></li>
+            </ul>
+          </div>
+
+          <div class="collab" data-reveal style="--d:.08s">
+            <h3 class="list-title">I'd love to collaborate on</h3>
+            <ul class="collab-list">
+              <li>SaaS products that need a strong full-stack or ML engineer</li>
+              <li>Open-source ML tooling and developer-productivity tools</li>
+              <li>Anything where LLMs meet real-world product impact</li>
+            </ul>
+            <h3 class="list-title">Ask me about</h3>
+            <ul class="chips">
+              <li>Building 0→1 fast</li><li>EdTech for Bharat</li><li>GEO &amp; AI visibility</li><li>Real-time apps</li><li>RAG</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Ashutosh Kumar Tripathi</p>
+      <p class="footer-note">Designed and built by hand. No template.</p>
+      <a href="./">Take the voyage →</a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <div class="wordmark" aria-hidden="true">Ashutosh</div>
+  </footer>
+
+  <!-- Command palette -->
+  <div class="palette" id="palette" hidden>
+    <div class="palette-backdrop" data-close></div>
+    <div class="palette-panel" role="dialog" aria-modal="true" aria-label="Command menu">
+      <div class="palette-input">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+        <input id="paletteInput" type="text" placeholder="Jump to a section or run a command" autocomplete="off" spellcheck="false" aria-label="Search commands" aria-controls="paletteList">
+        <span class="kbd">Esc</span>
+      </div>
+      <ul class="palette-list" id="paletteList" role="listbox"></ul>
+      <p class="palette-foot"><span><span class="kbd">↑</span><span class="kbd">↓</span> move</span><span><span class="kbd">↵</span> run</span></p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
